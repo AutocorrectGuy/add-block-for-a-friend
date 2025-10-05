@@ -1,0 +1,31 @@
+{
+	"manifest_version": 3,
+	"name": "TRI KALOTSA DEFENDER",
+	"version": "1.1.0",
+	"description": "Tri kalots will protect you from adds on https://multicrew-tank-combat.fandom.com",
+	"minimum_chrome_version": "115",
+
+	"action": { "default_title": "TRI KALOTSA DEFENDER" },
+
+	"permissions": [
+		"scripting",
+		"tabs",
+		"webNavigation",
+		"declarativeNetRequest"
+	],
+	"host_permissions": ["https://multicrew-tank-combat.fandom.com/*"],
+
+	"background": { "service_worker": "background.js" },
+
+	"declarative_net_request": {
+		"rule_resources": [
+			{ "id": "ruleset_1", "enabled": true, "path": "rules.json" }
+		]
+	},
+	"icons": {
+		"16": "images/icon-16.png",
+		"32": "images/icon-32.png",
+		"48": "images/icon-48.png",
+		"128": "images/icon-128.png"
+	}
+}

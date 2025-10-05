@@ -1,0 +1,218 @@
+[
+	{
+		"id": 1,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||googlesyndication.com^",
+			"resourceTypes": [
+				"script",
+				"image",
+				"xmlhttprequest",
+				"sub_frame",
+				"media",
+				"stylesheet",
+				"other"
+			]
+		}
+	},
+
+	{
+		"id": 2,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||doubleclick.net^",
+			"resourceTypes": [
+				"script",
+				"image",
+				"xmlhttprequest",
+				"sub_frame",
+				"media",
+				"stylesheet",
+				"other"
+			]
+		}
+	},
+
+	{
+		"id": 3,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||googletagservices.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "other"]
+		}
+	},
+
+	{
+		"id": 4,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||g.doubleclick.net^",
+			"resourceTypes": [
+				"script",
+				"xmlhttprequest",
+				"sub_frame",
+				"image",
+				"other"
+			]
+		}
+	},
+
+	{
+		"id": 5,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||adnxs.com^",
+			"resourceTypes": [
+				"script",
+				"xmlhttprequest",
+				"sub_frame",
+				"image",
+				"media",
+				"other"
+			]
+		}
+	},
+
+	{
+		"id": 6,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||rubiconproject.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "other"]
+		}
+	},
+
+	{
+		"id": 7,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||pubmatic.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "other"]
+		}
+	},
+
+	{
+		"id": 8,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||mookie1.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "image", "other"]
+		}
+	},
+
+	{
+		"id": 9,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||moatads.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "image", "other"]
+		}
+	},
+
+	{
+		"id": 10,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"initiatorDomains": ["multicrew-tank-combat.fandom.com"],
+			"urlFilter": "/ads/",
+			"resourceTypes": [
+				"script",
+				"xmlhttprequest",
+				"sub_frame",
+				"image",
+				"media",
+				"other"
+			]
+		}
+	},
+	{
+		"id": 11,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||cdn.jwplayer.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "media", "image", "other"]
+		}
+	},
+
+	{
+		"id": 12,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||jwplayer.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "media", "image", "other"]
+		}
+	},
+
+	{
+		"id": 13,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||jwplatform.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "media", "other"]
+		}
+	},
+
+	{
+		"id": 14,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||imasdk.googleapis.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "media", "other"]
+		}
+	},
+
+	{
+		"id": 15,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||spotxchange.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "media", "other"]
+		}
+	},
+
+	{
+		"id": 16,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||spotx.tv^",
+			"resourceTypes": ["script", "xmlhttprequest", "media", "other"]
+		}
+	},
+
+	{
+		"id": 17,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"urlFilter": "||playwire.com^",
+			"resourceTypes": ["script", "xmlhttprequest", "media", "other"]
+		}
+	},
+
+	{
+		"id": 18,
+		"priority": 1,
+		"action": { "type": "block" },
+		"condition": {
+			"initiatorDomains": ["multicrew-tank-combat.fandom.com"],
+			"urlFilter": "featured-video",
+			"resourceTypes": ["script", "xmlhttprequest", "media", "other"]
+		}
+	}
+]

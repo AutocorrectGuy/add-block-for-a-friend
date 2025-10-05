@@ -1,0 +1,41 @@
+/* Defensive hiding: immediately collapse common ad chrome on this Fandom wiki. */
+
+div[id^='top-ads'],
+#top-ads-container,
+#bottom-ads,
+.bottom-ads-container,
+.ad-slot,
+div[class*='ad-slot'],
+.gpt-ad,
+[data-ad],
+[data-ad-slot],
+[data-native-ad],
+[aria-label='Advertisement'],
+.advertisement,
+.ad,
+.rail-ads,
+.rail-module__ad,
+aside[class*='rail'] .rail-module:has([class*='ad']),
+.banner-notifications__ad,
+.mixed-content-footer,
+iframe[src*='googlesyndication.com'],
+iframe[src*='doubleclick.net'] {
+	display: none !important;
+	visibility: hidden !important;
+}
+
+/* Featured video kill switch (visual). */
+.featured-video,
+.featured-video__player-container,
+.featured-video__wrapper,
+.featured-video__atf,
+.featured-video__btf,
+section:has(.featured-video__player-container) {
+	display: none !important;
+	visibility: hidden !important;
+	height: 0 !important;
+}
+
+body {
+	overflow-y: auto !important;
+}
